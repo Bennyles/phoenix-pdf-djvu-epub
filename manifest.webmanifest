@@ -1,0 +1,12 @@
+{
+ "name":"Phoenix PDF & DJVU to EPUB",
+ "short_name":"Phoenix EPUB",
+ "description":"Konversi PDF dan DJVU menjadi EPUB reflowable dengan OCR.",
+ "start_url":"./",
+ "scope":"./",
+ "display":"standalone",
+ "orientation":"any",
+ "background_color":"#081426",
+ "theme_color":"#123d82",
+ "icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]
+}
